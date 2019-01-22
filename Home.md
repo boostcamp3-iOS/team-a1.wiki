@@ -1,5 +1,4 @@
 # Team Gardener
-#### Boost Camp A1 Team
 
 # tree app wiki!
 
