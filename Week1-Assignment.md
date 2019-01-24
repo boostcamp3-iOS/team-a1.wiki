@@ -66,7 +66,7 @@
 ### CRUD & HTTP Method Mapping
 
 |  <center>CRUD</center> |  <center>HTTP Method</center> |  <center>Function</center> |
-|:--------|:--------:|--------:|
+|:--------:|:--------:|:--------:|
 |**CREATE** | <center>POST</center> | *Base URI를 이용해 새로운 URI를 생성한다.* |
 |**READ** | <center>GET</center> | *URI의 데이터를 읽어온다.* |
 |**UPDATE** | <center>PUT</center> |*이미 존재하는 URI를 업데이트 한다.* |
