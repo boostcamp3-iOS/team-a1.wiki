@@ -67,7 +67,7 @@
 
 |  <center>CRUD</center> |  <center>HTTP Method</center> |  <center>Header3</center> |
 |:--------|:--------:|--------:|
-|**CREATE** | <center>cell 1x2 </center> |*cell 1x3* |
-|**READ** | <center>cell 2x2 </center> |*cell 2x3* |
-|**UPDATE** | <center>cell 3x2 </center> |*cell 3x3* |
-|**DELETE** | <center>cell 3x2 </center> |*cell 3x3* |
+|**CREATE** | <center>POST</center> |*cell 1x3* |
+|**READ** | <center>GET</center> |*cell 2x3* |
+|**UPDATE** | <center>PUT</center> |*cell 3x3* |
+|**DELETE** | <center>DELETE</center> |*cell 3x3* |
