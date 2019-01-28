@@ -27,3 +27,7 @@
   - Built-in Text Style을 사용하면 시각적으로 구별되는 방식으로 내용을 표현하면서 최적의 가독성을 유지할 수 있습니다.
   - 이 Style은 시스템 글꼴을 기반으로 하며 모든 글꼴 크기를 자동으로 추적하고 조정하는 동적 유형과 같은 인쇄 기능을 활용할 수 있습니다.
   - 참고 : [Human Interface Guideline - Typography](https://developer.apple.com/design/human-interface-guidelines/ios/visual-design/typography/)
+
+* 네트워킹에서 error 처리를 enum 값으로 정리하였고, 실패 시 Response의 Status Code 값을 인자로 넘겨 error.localizedDescription로 표현하고 싶은데 에러 value가 계속 찍히지 않는다.
+  - enum으로 에러를 정리하였다면, LocalizedError protocol을 채택하여 새로운 오류 설명을 정의 할 수 있습니다.
+  - 그렇다면 커스텀 에러를 통해 에러를 대응했다면 URLSession dataTask를 사용하여 나온 error 값은 처리하지 않아도 되는 건가?...
