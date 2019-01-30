@@ -22,7 +22,7 @@
 - `Refactor` : 기존 코드를 다른 방식으로 개선할 때 사용
 - `Remove` : 필요없는 코드 혹은 사라지는 기능을 제거할 때 사용
 - `Test` : 테스트 코드의 추가 혹은 변경 등 관련된 항목에 대한 코드 수정 시 사용
-- `Docs` : Readme , gitignore 등의 문서를 작성할 때 사용
+- `Doc` : Readme , gitignore 등의 문서를 작성할 때 사용
 
 
 ## Body
