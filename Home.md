@@ -8,6 +8,7 @@
 ## 👨‍🏫 Tutoring Log
 
 * [Week1](https://github.com/boostcamp3-iOS/team-a1/wiki/Week1)
+* [Week2](https://github.com/boostcamp3-iOS/team-a1/wiki/Week2---작성중)
 
 
 ## 📝 Assignment
