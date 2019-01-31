@@ -1,7 +1,7 @@
 ### 🐻 튜터님의 강조사항
 
 * 용어의 중요성
-* iOS개발자가 Human Interface Guide는 꼭 읽어봐야한다.
+* iOS개발자가 human interface guidelines는 꼭 읽어봐야한다.
 
 
 ### 🌝 모둠활동
@@ -20,4 +20,3 @@
     - [참고 : [UIStackView 공식 문서](https://developer.apple.com/documentation/uikit/uistackview/)]
 
 * OOP와 POP의 차이와 어떤 상황에서 더 좋을까? 
-
