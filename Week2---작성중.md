@@ -2,7 +2,9 @@
 
 * 용어의 중요성
 * iOS개발자가 human interface guidelines는 꼭 읽어봐야한다.
-
+* swift 가이드에 맞게 코드를 수정하자.
+* 구조를 손으로 직접 그려보자.
+* milestone에 이슈를 생성해보자.
 
 ### 🌝 모둠활동
 
@@ -20,3 +22,9 @@
     - [참고 : [UIStackView 공식 문서](https://developer.apple.com/documentation/uikit/uistackview/)]
 
 * OOP와 POP의 차이와 어떤 상황에서 더 좋을까? 
+
+* TableViewDelegate and DataSource에서
+  - Asks
+  - Tells
+  - Called
+
