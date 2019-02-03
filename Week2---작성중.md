@@ -27,4 +27,9 @@
   - Asks
   - Tells
   - Called
-
+* CGAffineTransform에 대하여
+  - 정의 : 2D 그래픽으로 그리기 위해 사용되는 아핀 변환 행렬
+  - 기능 : UIView의 서브 클래스에게 회전, 크기 조절, 위치 변환이나 기울이기 같은 효과를 줄 수 있습니다.
+  - 해석 : UIView를 3x3 행렬로 대치한 뒤, 변경되는 값 곱하여 3x3 행렬로 다시 표현하여 나타내는 기법
+  - UIView.animate(withDuration:delay:options:animations:completion:)와 찰떡궁합
+  - Reference : [Apple CGAffineTransaform 공식 문서](https://developer.apple.com/documentation/coregraphics/cgaffinetransform)
