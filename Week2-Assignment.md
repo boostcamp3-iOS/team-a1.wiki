@@ -40,7 +40,24 @@
 
 > 정의
 * ### MVC
-  - @
+  > Model - View - Controller
+  - Model : 데이터 모델, 비즈니스 로직으로 구성되며, 애플리케이션이 **무엇**을 할 것인지를 정의
+  - View : 사용자에게 제공되어 보여지는 UI로 구성되며, 화면에 무엇인가를 **보여주기 위한 역할**을 함
+  - Controller : 모델이 **어떻게** 처리할 지를 알려주는(notify) 역할과 Model과 View를 연결 시켜주는 역할을 함
+- 장단점 :
+  - 장점
+    - Model과 View를 완전히 분리시켜 이들의 재사용성을 높일 수 있습니다.
+    - 각각의 역할을 분명히 하여 코드가 목적대로 구분되지 않고 섞이는 스파게티 코드를 방지합니다.
+    - 매우 높은 생산성을 보여줍니다.
+  - 단점
+    - Massive ViewController 문제점 야기
+      - View나 Model에 들어가기엔 애매한 코드들이 모두 Controller로 들어가게 되는 경우
+    - View와 Controller가 라이프사이클에 의해 강하게 연결되어있습니다.
+      - 테스트가 힘들고, 여러 Side-Effect를 야기할 수 있습니다.
+- 참고자료 :
+  - [[MVC 참고자료 1](https://medium.com/@jang.wangsu/%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4-mvc-%ED%8C%A8%ED%84%B4%EC%9D%B4%EB%9E%80-1d74fac6e256)]
+  - [[MVC 참고자료 2](https://ko.wikipedia.org/wiki/%EB%AA%A8%EB%8D%B8-%EB%B7%B0-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC)]
+
 * ### MVVM
   > Model - View - ViewModel
   - Model : 데이터처리, 비지니스 논리, 서비스 클라이언트 등으로 구성됩니다.
@@ -64,7 +81,7 @@
   - View : 사용자에게 제공되어 보여지는 UI 부분
   - Presenter : View에서 요청한 정보를 Model로 부터 가공해서 View로 전달하는 부분
 - 특징 : 언뜻보면 MVC 와 상당히 유사하지만 아래와 같은 차이를 보인다.
-  - UIViewController는 View 의 역할을 가지고 있다. 또한 MVC에서 유저의 입력을 Controleller에서 받는 반면에 MVP에서는 View에서 유저의 입력을 받는다.
+  - UIViewController는 View 의 역할을 가지고 있다. 또한 MVC에서는 유저의 입력을 Controller에서 받는 반면에 MVP에서는 View에서 유저의 입력을 받는다.
   - Presenter는 레이아웃에 관련된 코드가 전혀 없고, ViewController의 라이프사이클에 전혀 영향을 끼치지 않는다.
 - 장단점 :
   - 장점
