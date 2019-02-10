@@ -39,9 +39,9 @@
 #### 1. MVC/MVVM/MVP 디자인 패턴
 
 > 정의
-* MVC
-  - 
-* MVVM
+* ### MVC
+  - @
+* ### MVVM
   > Model - View - ViewModel
   - Model : 데이터처리, 비지니스 논리, 서비스 클라이언트 등으로 구성됩니다.
   - View : 사용자의 눈에 보이는 인터페이스, 레이아웃
@@ -58,7 +58,7 @@
   - [[MVVM 참고자료 1](https://en.wikipedia.org/wiki/Model–view–viewmodel)]
   - [[MVVM 참고자료 2](https://justhackem.wordpress.com/2017/03/05/mvvm-architectural-pattern)]
 
-* MVP
+* ### MVP
   > Model - View - Presenter 
   - Model : 프로그램에서 사용되는 실제 데이터 및 데이터 조작 로직을 처리하는 부분
   - View : 사용자에게 제공되어 보여지는 UI 부분
