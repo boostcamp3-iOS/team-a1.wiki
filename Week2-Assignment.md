@@ -33,39 +33,39 @@
   - aaaa
 * MVVM
   > Model - View - ViewModel
-    - Model : 데이터처리, 비지니스 논리, 서비스 클라이언트 등으로 구성됩니다.
-    - View : 사용자의 눈에 보이는 인터페이스, 레이아웃
-    - ViewModel : View와는 Command, Data Binding로 연결하고 model과는 데이터를 주고 받습니다.
-  - 특징 :
-    - MVVM패턴은 Command패턴과 Data Binding패턴을 사용한다. 이 패턴으로 View와 ViewModel은 의존성이 사라집니다.
-    - ViewModel과 View는 1:N 관계
-  - 장단점 :
-    - 장점
-      - View와 ViewModel은 의존성을 없애 각각의 부분은 독립적이기 때문에 모듈화하여 개발할 수 있습니다.
-    - 단점
-      - ViewModel의 설계가 어렵습니다.
-  - 참고자료 : 
-    - [[MVVM 참고자료 1](https://en.wikipedia.org/wiki/Model–view–viewmodel)]
-    - [[MVVM 참고자료 2](https://justhackem.wordpress.com/2017/03/05/mvvm-architectural-pattern)]
+  - Model : 데이터처리, 비지니스 논리, 서비스 클라이언트 등으로 구성됩니다.
+  - View : 사용자의 눈에 보이는 인터페이스, 레이아웃
+  - ViewModel : View와는 Command, Data Binding로 연결하고 model과는 데이터를 주고 받습니다.
+- 특징 :
+  - MVVM패턴은 Command패턴과 Data Binding패턴을 사용한다. 이 패턴으로 View와 ViewModel은 의존성이 사라집니다.
+  - ViewModel과 View는 1:N 관계
+- 장단점 :
+  - 장점
+    - View와 ViewModel은 의존성을 없애 각각의 부분은 독립적이기 때문에 모듈화하여 개발할 수 있습니다.
+  - 단점
+    - ViewModel의 설계가 어렵습니다.
+- 참고자료 : 
+  - [[MVVM 참고자료 1](https://en.wikipedia.org/wiki/Model–view–viewmodel)]
+  - [[MVVM 참고자료 2](https://justhackem.wordpress.com/2017/03/05/mvvm-architectural-pattern)]
 
 * MVP
   > Model - View - Presenter 
-    - Model : 프로그램에서 사용되는 실제 데이터 및 데이터 조작 로직을 처리하는 부분
-    - View : 사용자에게 제공되어 보여지는 UI 부분
-    - Presenter : View에서 요청한 정보를 Model로 부터 가공해서 View로 전달하는 부분
-  - 특징 : 언뜻보면 MVC 와 상당히 유사하지만 아래와 같은 차이를 보인다.
-    - UIViewController는 View 의 역할을 가지고 있다. 또한 MVC에서 유저의 입력을 Controleller에서 받는 반면에 MVP에서는 View에서 유저의 입력을 받는다.
-    - Presenter는 레이아웃에 관련된 코드가 전혀 없고, ViewController의 라이프사이클에 전혀 영향을 끼치지 않는다.
-  - 장단점 :
-    - 장점
-      - UIViewController에 View만 존재하고 Presenter는 구분되어 있으므로 뷰의 재사용성 덕분에 비즈니스 로직 테스트의 용이성을 지닌다.
-      - Model과 View는 서로를 전혀 알 필요가 없다.
-    - 단점 : 
-      - View와 Presenter가 1:1의 강한 의존성을 갖게 된다.
-      - MVC 패턴에 비해서 코드의 양이 길어진다.
-  - 참고자료 : 
-    - [[MVP 참고자료 1](https://medium.com/ios-os-x-development/ios-architecture-patterns-ecba4c38de52)]
-    - [[MVP 참고자료 2](https://magi82.github.io/android-mvc-mvp-mvvm/)]
+  - Model : 프로그램에서 사용되는 실제 데이터 및 데이터 조작 로직을 처리하는 부분
+  - View : 사용자에게 제공되어 보여지는 UI 부분
+  - Presenter : View에서 요청한 정보를 Model로 부터 가공해서 View로 전달하는 부분
+- 특징 : 언뜻보면 MVC 와 상당히 유사하지만 아래와 같은 차이를 보인다.
+  - UIViewController는 View 의 역할을 가지고 있다. 또한 MVC에서 유저의 입력을 Controleller에서 받는 반면에 MVP에서는 View에서 유저의 입력을 받는다.
+  - Presenter는 레이아웃에 관련된 코드가 전혀 없고, ViewController의 라이프사이클에 전혀 영향을 끼치지 않는다.
+- 장단점 :
+  - 장점
+    - UIViewController에 View만 존재하고 Presenter는 구분되어 있으므로 뷰의 재사용성 덕분에 비즈니스 로직 테스트의 용이성을 지닌다.
+    - Model과 View는 서로를 전혀 알 필요가 없다.
+  - 단점 : 
+    - View와 Presenter가 1:1의 강한 의존성을 갖게 된다.
+    - MVC 패턴에 비해서 코드의 양이 길어진다.
+- 참고자료 : 
+  - [[MVP 참고자료 1](https://medium.com/ios-os-x-development/ios-architecture-patterns-ecba4c38de52)]
+  - [[MVP 참고자료 2](https://magi82.github.io/android-mvc-mvp-mvvm/)]
 
 > 프로젝트 설계에서 디자인 패턴이 왜 필요할까?
 
