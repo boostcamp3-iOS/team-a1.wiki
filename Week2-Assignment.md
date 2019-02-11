@@ -96,4 +96,7 @@
 
 > 프로젝트 설계에서 디자인 패턴이 왜 필요할까?
 
+
 #### 2. Cocoa Touch Framework는 어떤 디자인 패턴일까?
+
+ - [[사용된 디자인 패턴](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CocoaFundamentals/CocoaDesignPatterns/CocoaDesignPatterns.html#//apple_ref/doc/uid/TP40002974-CH6-SW6)]
