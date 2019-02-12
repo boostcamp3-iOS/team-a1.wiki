@@ -94,8 +94,12 @@
   - [[MVP 참고자료 1](https://medium.com/ios-os-x-development/ios-architecture-patterns-ecba4c38de52)]
   - [[MVP 참고자료 2](https://magi82.github.io/android-mvc-mvp-mvvm/)]
 
-> 프로젝트 설계에서 디자인 패턴이 왜 필요할까?
 
+> 프로젝트 설계에서 디자인 패턴이 왜 필요할까?에 대한 팀원 간 토론입니다.
+
+#### 성준 : 팀원분들께서는 팀 프로젝트나 개인 프로젝트를 진행하실때 디자인 패턴을 어떠한 목적으로 사용을 하시나요?
+
+***
 
 #### 2. Cocoa Touch Framework는 어떤 디자인 패턴일까?
 
