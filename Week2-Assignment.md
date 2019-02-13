@@ -117,5 +117,8 @@
 * 79년도에 제록스 팰러앨토 연구소에서 MVC 패턴이란 것이 최초로 소개되었다고 합니다.
 * 그래서 개발 연도를 고려해봤을 때, Cocoa Touch의 전신인 Cocoa가 개발되었을 당시 MVC 패턴이 가장 효율적이고, 획기적인 아키텍처이였기에 MVC 패턴을 채용한 것이 아닐까 추측해봅니다.
 * 여러분 생각은 어떠신가요?
+* 참고자료
+  - [Cocoa (API) 역사](https://en.wikipedia.org/wiki/Cocoa_(API)#History)
+  - [MVC의 역사](https://ko.wikipedia.org/wiki/%EB%AA%A8%EB%8D%B8-%EB%B7%B0-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC#%EA%B5%AC%EC%84%B1%EC%9A%94%EC%86%8C)
 
  - [[사용된 디자인 패턴](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CocoaFundamentals/CocoaDesignPatterns/CocoaDesignPatterns.html#//apple_ref/doc/uid/TP40002974-CH6-SW6)]
