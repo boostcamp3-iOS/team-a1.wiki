@@ -120,5 +120,3 @@
 * 참고자료
   - [Cocoa (API) 역사](https://en.wikipedia.org/wiki/Cocoa_(API)#History)
   - [MVC의 역사](https://ko.wikipedia.org/wiki/%EB%AA%A8%EB%8D%B8-%EB%B7%B0-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC#%EA%B5%AC%EC%84%B1%EC%9A%94%EC%86%8C)
-
- - [[사용된 디자인 패턴](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CocoaFundamentals/CocoaDesignPatterns/CocoaDesignPatterns.html#//apple_ref/doc/uid/TP40002974-CH6-SW6)]
