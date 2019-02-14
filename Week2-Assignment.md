@@ -129,4 +129,4 @@
 
 
 #### 혜리 :
-* 바인딩, 다큐먼트 아키텍처, 스크립팅 등 같이 많은 Cocoa의 기술과 아키텍처가 MVC에 기반하고 있기 때문에 Cocoa touch, Cocoa touch Framework 또한 MVC에 기반으로 작성된 것 같습니다
+* 바인딩, 다큐먼트 아키텍처, 스크립팅 등 같이 많은 Cocoa의 기술과 아키텍처가 MVC에 기반하고 있기 때문에 Cocoa touch, Cocoa touch Framework 또한 MVC에 기반으로 작성된 것 같습니다.
