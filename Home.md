@@ -9,7 +9,7 @@
 
 * [Week1](https://github.com/boostcamp3-iOS/team-a1/wiki/Week1)
 * [Week2](https://github.com/boostcamp3-iOS/team-a1/wiki/Week2)
-
+* [Week3](https://github.com/boostcamp3-iOS/team-a1/wiki/Week3)
 
 ## 📝 Assignment
 
