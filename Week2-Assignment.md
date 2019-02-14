@@ -126,3 +126,7 @@
 * 참고자료
   - [Cocoa (API) 역사](https://en.wikipedia.org/wiki/Cocoa_(API)#History)
   - [MVC의 역사](https://ko.wikipedia.org/wiki/%EB%AA%A8%EB%8D%B8-%EB%B7%B0-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC#%EA%B5%AC%EC%84%B1%EC%9A%94%EC%86%8C)
+
+
+#### 혜리 :
+* 바인딩, 다큐먼트 아키텍처, 스크립팅 등 같이 많은 Cocoa의 기술과 아키텍처가 MVC에 기반하고 있기 때문에 Cocoa touch, Cocoa touch Framework 또한 MVC에 기반으로 작성된 것 같습니다
