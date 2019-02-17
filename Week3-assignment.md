@@ -113,14 +113,14 @@ Shortcut Types
 * 사용자들을 새로운 경로로 유입되게 할 수 있습니다.
 * NSUserActivity 또는 Intents를 Shortcut에 적용시킬 수 있습니다.
 
-### SiriKit Shortcuts에 대한 개인적인 생각
-> SiriKit Shortcuts에 대한 개인적인 생각
+### Siri Shortcuts에 대한 개인적인 생각
+> Siri Shortcuts에 대한 개인적인 생각
   - 결론부터 말하자면 SiriKit + Shortcuts는 엄청난 시너지를 내는 것 같다.
   - SiriKit은 이전에 한정된 기능(ex. messaging, payment...)만 제공했었기에 개인 비서라고 불리기엔 부족한 점이 많았다.
   - 그러나 Shortcut의 Intents Extension을 SiriKit과 연동시키니 APP을 서비스하는 입장에서 서비스를 제공할 수 있는 방법이 다양해진 것 같다.
   - 이로 인해 영상 중반에 Speaker가 언급했듯이, 사용자들을 서비스로 유입시킬 수 있는 새로운 길을 개척했다고 볼 수 있을 것 같다.
   - 앱을 굳이 실행시키지 않더라도, 말 한마디면 원하는 기능이 모두 저절로 작동하니까!
-    - 너무나도 편한 기능인데, SiriKit Shortcuts을 적용시킨 서비스가 별로 없다보니 아직 많이 보편화가 되지 않았다고 생각한다.
+    - 너무나도 편한 기능인데, Siri Shortcuts을 적용시킨 서비스가 별로 없다보니 아직 많이 보편화가 되지 않았다고 생각한다.
 
 > TREE 앱에 적용 시킬 수 있는 부분
 * 급상승 검색어
@@ -133,7 +133,7 @@ Shortcut Types
 
 > 다른 팀에 적용 시켜볼 수 있는 부분
 * 경조사 팀
-  - SiriKit Shortcuts와 가장 잘 맞는 서비스라고 생각한다.
+  - Siri Shortcuts와 가장 잘 맞는 서비스라고 생각한다.
   - 경조사를 등록하는 프로세스를 SiriKit으로 한번에 시켜준다면 매번 손으로 입력해야 된다는 번거로움을 해소할 수 있지 않을까 싶다.
 
 * 미세먼지 팀
