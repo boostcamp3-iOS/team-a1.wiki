@@ -14,3 +14,8 @@
   - request. 대상이 두 개가 있을 때. 다른 대상에게 하는 요청. 주어가 목적어 대상에게 요구해서 응답을 받을때.
 
 ### 👨‍💻 고민거리
+
+* 권한 확인은 앱 최초 실행 1회만 확인하고 사용자가 권한 거부 할 시 설정 가서 바꾸지 않는 이상 다시 권한 확인 요청은 하지 않는 것이 맞는건가?...
+  - Subsequent calls to the method do not prompt the user again.
+  - 다시 사용자에게 요청하지 않는다.
+  - 참고자료 : [](https://developer.apple.com/documentation/sirikit/inpreferences/1829429-requestsiriauthorization)
