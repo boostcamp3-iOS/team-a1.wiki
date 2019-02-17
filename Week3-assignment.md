@@ -73,6 +73,8 @@ Define Shortcut -> donate shortcout -> handle shortcut
 
 ### Demo - Soup Chef (10분 40초)
 
+[Soup Chef Example](https://developer.apple.com/documentation/sirikit/soup_chef_accelerating_app_interactions_with_shortcuts)
+
 #### Intents.intentdefinition
 Parameters
 * Siri에게 넘기고자 하는 인자들을 정의하는 곳
