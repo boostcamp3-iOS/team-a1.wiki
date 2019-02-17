@@ -53,7 +53,7 @@ Define Shortcut -> donate shortcout -> handle shortcut
 > Intents
 * SiriKit과의 상호작용을 하기위한 Extension
 
-* 사용한다면 가능한 것 들
+* 사용한다면 가능한 것들
   * Siri의 Voice Response를 Custom 할 수 있다.
   * 물론 View Response도 Custom 할 수 있다.
 
