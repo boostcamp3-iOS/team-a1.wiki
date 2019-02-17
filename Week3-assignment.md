@@ -57,7 +57,7 @@ Define Shortcut -> donate shortcout -> handle shortcut
   * Siri의 Voice Response를 Custom 할 수 있다.
   * 물론 View Response도 Custom 할 수 있다.
 
-* SiriKit에는 다음과 같은 Default 기능들이 내장되어 있다.
+* SiriKit에는 다음과 같은 Default 기능들이 내장되어 있다. (SiriKit은 아래 기능들 밖에 사용하지 못한다...)
   * Messaging
   * Climate and Radio
   * Photo Search
