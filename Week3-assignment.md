@@ -142,3 +142,91 @@ Shortcut Types
   - 위젯도 분명 미세먼지를 알려줄 수 있는 좋은 기능이지만, Siri로 현재 기상 상태를 알려주고 간단한 Response Templete을 적용한다면 더 사용자 친화적일 것 같다.
 
 ***
+
+
+## Swift Generics (Expanded)
+
+**Author: 혜리**
+
+[WWDC 2018 Generic Extension](https://developer.apple.com/videos/play/wwdc2018/406/)
+
+- Swift Generic 
+  - Swift 1.0 - Generic types / Generic functions
+  - Swift 2.0 - Protocol extensions / Default impletmentations
+  - Swift 3.0 - Protocol operators / Generic typealiases 
+  - Swift 3.1 - Nested generic types / Concrete type constraints
+  - Swift 4.0 - Associated type where clauses / Generic subscripts
+  - Swift 4.1 Conditional conformance / Recursive constraints
+
+- Generic
+> 제네릭은 Swift에서 가장 강력한 기능 중 하나로 Swift 표준 라이브러리 대다수는 제네릭 코드로 만들졌습니다.
+
+- 버퍼 struct
+```
+struct Buffer {
+    var count: Int
+	
+    subscript(at: Int) -> Any {
+		
+    }
+}
+```
+
+- Q. 각 요소를 index로 가져오는 방법이 있지만 리턴 타입을 무엇으로 만들어야 할까요?
+  - A. Generic이 없다면 우리가 버퍼에 넣고 싶은 것을 표현할 수 있는 타입인 Any로 넣어야합니다.
+
+- Any로 넣게되면 그 유형을 꺼내서 사용해야한다. 또한 오류가 발생하기 쉽습니다.
+  - 예를들어 문자열의 버퍼에 정수를 넣으면 ? Oh No 😭!!!!!
+
+- Q.어떻게 메모리에 표현될까? 
+  - ㅁ-ㅁ-ㅁ-ㅁ-ㅁ 이런 느낌 ..
+
+  - 문자열 버퍼를 이상적으로 표현하면 모든 요소가 나란히 연속적인 메모리 블록이됩니다.
+
+  - type이 지정되지 않은 접근 방식을 사용하면 이 방법이 효과가 없습니다.
+
+    - 왜나면 버퍼는 어떤 종류의 타입을 포함할지 미리 알지 못하기 때문입니다.
+
+  - Any를 사용하면 tracking과 boxing 및 unboxing에 많은 오버헤드가 있습니다.
+
+  - 따라서 사용의 용이성과 정확성 뿐 아니라 성능상의 문제가 발생한다.
+
+```
+struct Buffer<Element> {
+    var count: Int
+	
+    subscript(at: Int) -> Element {
+		
+    }
+}
+```
+
+- Element는 컴파일러가 버퍼에 무엇을 포함 할 것인지를 알려주는 컴파일 타임 argument라고 생각하면 됩니다.
+
+- 버퍼에서 Element를 가져올 때 따로 Any와 같이 변환 할 필요가 없습니다.
+
+- 예를들어 스트링 버퍼에 정수를 넣으면 ? 즉 실수를 한 경우 컴파일러가 에러를 발생시킵니다.
+    - 컴파일러가 Element 내용이 무엇이여야하는지 추측이 가능하기 때문이다.
+    - `there's no such type as buffer without an associated element type.` 
+
+- 즉 제네릭을 사용하면 오버헤드없이 연속적인 메모리 블록에 모든 Element를 보유합니다.
+  - 사용의 용이성과 정확성 👍
+
+### Summary
+* Generic을 활용해 다양한 데이터 타입을 처리할 수 있습니다.
+* 재사용가능한 함수와 타입이 어떤 타입과 작업할 수 있도록 요구사항을 정의할 수 있습니다.
+* 의도를 명확하게 표현하고 추상적인 방법으로 코드를 작성할 수 있습니다.
+
+> TREE 앱에 적용 시킬 수 있는 부분
+* ArticleViewer
+  - Search, Live, Scrap에서 뷰어를 사용하는데 각각의 데이터 타입이 있기 때문에 이 부분에서 제네릭을 활용하면 코드 중복을 줄일 수 있을 것 같습니다.
+* APIManager
+  - Generic을 활용하여 코드 중복을 줄일 수 있습니다. (예시: Result)
+
+> 다른 팀에 적용 시켜볼 수 있는 부분
+* 경조사
+  - 동일한 기능을 구현하는데 타입이 여러 가지인 함수가 많을 것입니다. 그럴 때 타입마다 함수를 구현하지 않고 제네릭을 활용하여 관련 타입을 위한 (where) 요구 사항을 정의하여 사용하면 유용할 것입니다.
+
+***
+
+
