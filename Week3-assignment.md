@@ -2,6 +2,7 @@
 > 자신이 만든 버튼 클래스를 라이브러리로 사용할 수 있도록 CocoaPods에 등록
 
 - [혜리](https://github.com/kimhyeri/PodTest)
+- [성준](https://cocoapods.org/pods/CustomButton)
 ## 모둠별 🤝
 
 ### Q1. 스위프트에 옵셔널은 왜 존재할까?
